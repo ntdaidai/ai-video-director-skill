@@ -1,0 +1,6 @@
+interface:
+  display_name: "Video Director · 视频创作导演"
+  short_description: "先梳理视频流程与素材，再把 3D、2.5D 和界面演示写成可执行镜头提示词"
+  default_prompt: "使用 $video-director 根据已有想法和素材梳理视频流程，提醒我补齐关键缺口，并给出分镜与镜头提示词。"
+policy:
+  allow_implicit_invocation: true

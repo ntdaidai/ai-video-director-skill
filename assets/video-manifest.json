@@ -1,0 +1,40 @@
+{
+  "version": "1124巡管用词定稿",
+  "finalized_on": "2026-11-24",
+  "source_filename": "路演主线-1124巡管用词定稿.mp4",
+  "duration_seconds": 128.533333,
+  "release_tag": "v1.0.0",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "codec_name": "aac",
+      "r_frame_rate": "0/0"
+    }
+  ],
+  "files": [
+    {
+      "name": "final-roadshow-1080p.mp4",
+      "size_bytes": 174017599,
+      "sha256": "a4c03b023c482d4914fae30d2c473c439d3eaf64cf109349e82f828f269e25b3",
+      "role": "Original final video, byte-identical"
+    },
+    {
+      "name": "share-roadshow-720p.mp4",
+      "size_bytes": 11431089,
+      "sha256": "ec66355e5f39654b6d5e927e126c17c11a5e2937ccaf5f0dc0cd1e6d2aca7e78",
+      "role": "Complete lightweight transcode"
+    }
+  ],
+  "verification": {
+    "source_full_decode": "passed",
+    "preview": "selected frames inspected"
+  }
+}
